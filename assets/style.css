@@ -1,0 +1,67 @@
+/* 自定义样式 v4 */
+body {
+    background-color: #f8f9fa;
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+main {
+    flex: 1;
+}
+
+/* 首页 Hero Section */
+.hero-section {
+    background: linear-gradient(45deg, #0d6efd, #6f42c1);
+    color: white;
+    padding: 6rem 1rem;
+    text-align: center;
+}
+
+/* 首页 Feature Section */
+.feature-icon {
+    width: 4rem;
+    height: 4rem;
+    font-size: 2rem;
+}
+
+/* 后台通用 */
+.main-container { display: flex; flex: 1; }
+.sidebar { width: 250px; flex-shrink: 0; background-color: #fff; border-right: 1px solid #dee2e6; }
+.content { flex-grow: 1; padding: 2rem; }
+
+.sidebar .nav-link { color: #333; }
+.sidebar .nav-link.active { background-color: #0d6efd; color: white; }
+.sidebar .nav-link:hover { background-color: #e9ecef; }
+.sidebar .nav-link i { width: 20px; text-align: center; }
+
+/* 工单页面 */
+.card-reply {
+    margin-bottom: 1rem;
+    border-left-width: 4px;
+}
+.card-reply.is-admin {
+    border-left-color: #198754; /* Green */
+    background-color: #f6fff8;
+}
+.card-reply.is-user {
+    border-left-color: #0d6efd; /* Blue */
+}
+.status-badge {
+    font-size: .8rem;
+    padding: .4em .7em;
+    vertical-align: middle;
+}
+.status-open { background-color: #198754; } /* Green */
+.status-answered { background-color: #0d6efd; } /* Blue */
+.status-closed { background-color: #6c757d; } /* Gray */
+
+/* 用户状态 */
+.status-normal { color: #198754; }
+.status-banned { color: #dc3545; }
+
+
+@media (max-width: 768px) {
+    .main-container { flex-direction: column; }
+    .sidebar { width: 100%; height: auto; border-right: none; border-bottom: 1px solid #dee2e6;}
+    .content { padding: 1rem; }
+}
